@@ -8,9 +8,7 @@ The application allows users to select a city and instantly fetch accurate daily
 
 ## Live Demo
 
-Coming soon...
-
----
+[View Live Demo](https://nourzzoubi.github.io/prayer-times-web-app/)
 
 ## Preview
 
